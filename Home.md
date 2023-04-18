@@ -71,14 +71,11 @@ Analytics/activity/contribution/Lab
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
-
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 ## Heading 2
 
 ### Another title
-![licensed-image](https://user-images.githubusercontent.com/130982514/232469799-aaa429a0-4223-4ff9-9bcc-f380e4562c6b.jpg)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Ru5ellA-4hM">

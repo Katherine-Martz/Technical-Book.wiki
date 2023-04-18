@@ -21,6 +21,7 @@ Create some user guide to programm, game, app.
 TESO- can be user guide for client & web page.
 
 Test Cases-for some programs, apps 
+F.lux (potential app)
 
 Meta languages (potential app)
 

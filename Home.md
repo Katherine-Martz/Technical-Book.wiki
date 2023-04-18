@@ -9,7 +9,60 @@
 --- | --- | ---
 | col1 text | col 2 text| col 3 text |
 
-Tables in the wiki:
+Arcehage Calculator/Info/Packs calculator + profit
+
+Valheilm- waiting for promotion to get a copy.
+
+Archeage- will play with some date for exersise & learning.
+
+User Guide
+Create some user guide to programm, game, app.
+
+TESO- can be user guide for client & web page.
+
+Test Cases-for some programs, apps 
+
+Meta languages (potential app)
+
+Busuu (potential app)
+
+Drops (potential app)
+
+Transformation Pages-theory info.
+
+Translator notebooks-theory info.
+
+Test Case/Excel-Execution
+
+Accounting-Audit (application)
+1. User is putting information about budget.
+2. User is suggested on how to improve the budget.
+
+[Typos, writing style.
+Visuality, Feedback, Opinion- Analyze-Filer] - It's taken in consideration when writing the documentation.
+
+Task manager-Simple TO-Do list & Kanban, drag-n-drop board.
+
+Sales-Chart which uses info on sailing in acreage.
+
+Energy consumption- can also be allying to archage.
+
+Weather app- information about weather based on localization/ input localization.
+
+Health app-can be gamified version for users to set/ suggested.
+
+ 
+Snowdrift (Naver/baidu) Java/ javascript)
+
+Mail/Chat/Profile/View/ Forum (PHP)
+
+Explore-Search engine-knowledge hub/Video/picture compass
+
+Chat/Storage/Knowledge/skills/Edu
+
+Blog/Wiki/Content/Negotiations-Trade/Store
+
+Analytics/activity/contribution/Lab
 
 | **Information type** | **Description** |
  --- | ---
